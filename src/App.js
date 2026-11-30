@@ -36,7 +36,7 @@ function Page() {
   // Meta Pixel base code + PageView are in public/index.html
   useEffect(() => { captureAttribution(); }, []);
 
-  // "Subscribe with 20% off" on a card: Pixel event, stop the timer, open the coupon pop-up
+  // "Subscribe with 15% off" on a card: Pixel event, stop the timer, open the coupon pop-up
   const handleSubscribe = (item) => {
     fire("subscribeClick", pixelParams(item));
     claim();

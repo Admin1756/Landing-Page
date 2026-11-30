@@ -12,14 +12,14 @@ export const ZAMZAM_WHATSAPP = "918694010200";     // digits only, used in wa.me
 export const SEBI_REG_NUMBER = "INH000016199";
 export const YOUTUBE_VIDEO_ID = "-OjKbz_P-tQ";
 
-/* ---------- 20% offer ---------- */
+/* ---------- 15% offer ---------- */
 export const COUPON_CODE = "ZAMZAM20";
 export const OFFER_MS = 3 * 60 * 60 * 1000;          // countdown length (per visitor)
 export const OFFER_DEADLINE_KEY = "zz_offer_deadline_v1";
 export const OFFER_CLAIMED_KEY = "zz_offer_claimed_v1";
 // Shown once a visitor clicks any offer button (subscribe, contact, finished Financial Freedom plan).
 // The countdown stops at the same moment.
-export const OFFER_WON_TITLE = "Congratulations! You have won 20% off on all our smallcases.";
+export const OFFER_WON_TITLE = "Congratulations! You have won 15% off on all our smallcases.";
 export const OFFER_WON_DETAIL = "Details of the offer and some other free Zamzam tools will be delivered to your inbox.";
 
 /* ---------- Meta (Facebook) Pixel ----------
@@ -27,7 +27,7 @@ export const OFFER_WON_DETAIL = "Details of the offer and some other free Zamzam
    Events are fired through src/utils/pixel.js using the names below.
    standard:true => fbq('track'), standard:false => fbq('trackCustom'). */
 export const PIXEL_EVENTS = {
-  // Smallcase "Subscribe with 20% off" button on a card -> opens the coupon pop-up
+  // Smallcase "Subscribe with 15% off" button on a card -> opens the coupon pop-up
   subscribeClick:   { name: "InitiateCheckout",           standard: true  },
   // Final button in the pop-up (copy code + go to smallcase). Fires this AND a per-smallcase custom
   // event named  Subscribe_<scid>  (e.g. Subscribe_ZMZMSB_0001) so each smallcase can be tracked on its own.

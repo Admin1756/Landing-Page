@@ -40,7 +40,7 @@ export default function SmallcaseCard({ item, onInvest }) {
 
       <div className="zz-card-foot">
         <button className="btn gold" onClick={() => onInvest({ ...item, link: item.link || ZAMZAM_URL })}>
-          Subscribe with 20% off
+          Subscribe with 15% off
         </button>
       </div>
     </article>

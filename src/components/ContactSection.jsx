@@ -105,7 +105,7 @@ export default function ContactSection() {
               <div className={"zz-consent" + (errors.consent ? " has-error" : "")}>
                 <label>
                   <input id="ct-consent" type="checkbox" checked={form.consent} onChange={set("consent")} />
-                  <span>I agree to be contacted by Zamzam Capital about my question, the 20% offer and updates by phone, email and WhatsApp.</span>
+                  <span>I agree to be contacted by Zamzam Capital about my question, the 15% offer and updates by phone, email and WhatsApp.</span>
                 </label>
                 {errors.consent && <p className="zz-error" role="alert">{errors.consent}</p>}
               </div>

@@ -21,11 +21,11 @@ export default function OfferBanner() {
           </>
         ) : left > 0 ? (
           <>
-            Get 20% off on all smallcases. Ends in{" "}
+            Get 15% off on all smallcases. Ends in{" "}
             <span className="zz-offer-timer">{pad(h)}:{pad(m)}:{pad(s)}</span>
           </>
         ) : (
-          <>The 20% offer has ended.</>
+          <>The 15% offer has ended.</>
         )}
       </div>
     </>

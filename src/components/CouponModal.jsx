@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { COUPON_CODE } from "../config";
 import OfferWon from "./OfferWon";
 
-/** Opens when "Subscribe with 20% off" is clicked on a card. `onProceed` fires the final-button pixel events. */
+/** Opens when "Subscribe with 15% off" is clicked on a card. `onProceed` fires the final-button pixel events. */
 export default function CouponModal({ item, onProceed, onClose }) {
   const [copied, setCopied] = useState(false);
 
@@ -26,7 +26,7 @@ export default function CouponModal({ item, onProceed, onClose }) {
     <div className="zz-modal-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="zz-modal" role="dialog" aria-modal="true" aria-labelledby="zz-coupon-title">
         <button className="zz-modal-close" onClick={onClose} aria-label="Close">&times;</button>
-        <h3 id="zz-coupon-title">Claim Your 20% Discount</h3>
+        <h3 id="zz-coupon-title">Claim Your 15% Discount</h3>
         <OfferWon compact />
         <p>Use this offer code while paying for the subscription to <b>{item.name}</b>.</p>
         <div className="zz-coupon">

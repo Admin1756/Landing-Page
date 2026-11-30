@@ -3,12 +3,12 @@
 React (Create React App), hosted on Cloudflare Pages. Leads are saved to Google Sheets through Google Apps Script.
 
 Page flow: offer bar with countdown, **Financial Freedom calculator in the hero banner**, comparison chart,
-six smallcase cards (each with *Subscribe with 20% off*), growth calculator, **About the Founder**,
+six smallcase cards (each with *Subscribe with 15% off*), growth calculator, **About the Founder**,
 testimonials, FAQs, contact form.
 
-## The 20% offer
+## The 15% offer
 The 3-hour countdown **stops and turns into the congratulations message** the moment a visitor clicks any offer button:
-- *Subscribe with 20% off* on any smallcase card
+- *Subscribe with 15% off* on any smallcase card
 - *Call or WhatsApp Us*, or sends the contact form
 - finishes the Financial Freedom plan
 
@@ -21,7 +21,7 @@ Base code + `PageView` are in `public/index.html`. Events are in `src/config.js`
 | What the visitor does | Event |
 |---|---|
 | Opens the page | `PageView` |
-| Clicks **Subscribe with 20% off** on a smallcase card | `InitiateCheckout` (content_name = smallcase) |
+| Clicks **Subscribe with 15% off** on a smallcase card | `InitiateCheckout` (content_name = smallcase) |
 | Clicks **Copy code & subscribe** in the pop-up | `Subscribe` **and** custom `Subscribe_<scid>`, e.g. `Subscribe_ZMZMSB_0001`, `Subscribe_ZMZMNM_0001` (one per smallcase) |
 | Clicks **Call or WhatsApp Us**, or sends the contact form | `Contact` |
 | Clicks **View Comparison Chart** | custom `ViewComparisonChart` |

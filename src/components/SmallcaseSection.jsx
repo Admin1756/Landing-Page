@@ -14,7 +14,7 @@ export default function SmallcaseSection({ onInvest }) {
   return (
     <section id="smallcases" className="zz-smallcases">
       <h2>Choose your smallcase</h2>
-      <p className="zz-section-lead">Filter by risk profile. Click <b>Subscribe with 20% off</b> to claim your discount coupon.</p>
+      <p className="zz-section-lead">Filter by risk profile. Click <b>Subscribe with 15% off</b> to claim your discount coupon.</p>
 
       <div className="zz-filters">
         {["All", "Low", "Medium", "High"].map((r) => (
