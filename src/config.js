@@ -13,7 +13,7 @@ export const SEBI_REG_NUMBER = "INH000016199";
 export const YOUTUBE_VIDEO_ID = "-OjKbz_P-tQ";
 
 /* ---------- 15% offer ---------- */
-export const COUPON_CODE = "ZAMZAM20";
+export const COUPON_CODE = "ZAMZAM15";
 export const OFFER_MS = 3 * 60 * 60 * 1000;          // countdown length (per visitor)
 export const OFFER_DEADLINE_KEY = "zz_offer_deadline_v1";
 export const OFFER_CLAIMED_KEY = "zz_offer_claimed_v1";
