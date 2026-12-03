@@ -5,9 +5,9 @@ export const VIDEOS = {
     items: [
       { lang: "English", url: "https://youtube.com/shorts/bxUOy1jiziA" },
       { lang: "Hindi",   url: "https://youtube.com/shorts/e6pdeUtNxF4" },
-      { lang: "Malayalam",   url: "https://youtube.com/shorts/F_L_ak7jhUM" },
-      { lang: "Tamil",  url: "https://youtube.com/shorts/EgCrzur8vys" },
-    ],
+      { lang: "Malayalam",   url: "https://youtube.com/shorts/EgCrzur8vys" },
+      { lang: "Tamil",  url: "https://youtube.com/shorts/GyeOpNcpLd0" },
+         ],
   },
   subscribe: {
     title: "How to subscribe and invest in smallcase",
