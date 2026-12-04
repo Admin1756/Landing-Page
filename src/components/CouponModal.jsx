@@ -12,13 +12,44 @@ export default function CouponModal({ item, onProceed, onClose }) {
     return () => document.removeEventListener("keydown", onKey);
   }, [onClose]);
 
-  const handleProceed = async () => {
+  // Synchronous fallback for browsers/webviews where navigator.clipboard is missing or blocked.
+  const legacyCopy = (text) => {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;font-size:16px;";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      const ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch {
+      return false;
+    }
+  };
+
+  const handleProceed = () => {
     if (copied) return;
     setCopied(true);
     onProceed(item);
-    // Open the tab straight away, inside the click, so phones and Safari don't treat it as a pop-up.
+
+    // 1) COPY FIRST, while this page is still focused and the click is still "fresh".
+    //    (Opening the new tab first steals focus, which makes clipboard.writeText fail.)
+    let pending = null;
+    if (navigator.clipboard && window.isSecureContext) {
+      try { pending = navigator.clipboard.writeText(COUPON_CODE); } catch { pending = null; }
+    }
+    if (pending) {
+      pending.catch(() => legacyCopy(COUPON_CODE));
+    } else {
+      legacyCopy(COUPON_CODE);
+    }
+
+    // 2) THEN open the tab, still synchronously inside the click so pop-up blockers allow it.
     window.open(item.link, "_blank", "noopener,noreferrer");
-    try { await navigator.clipboard.writeText(COUPON_CODE); } catch { /* clipboard blocked: code is on screen */ }
     setTimeout(onClose, 1500);
   };
 
